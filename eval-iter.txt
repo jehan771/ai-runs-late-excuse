@@ -1,0 +1,12 @@
+# LOCAL EVAL — ai-runs-late — iterasi upgrade (proxy pairwise vs incumbent, skor game = 0.5+margin/10)
+# v1 (round-robin 13 kandidat, 78 pasang): C5 "I was on time in my training data. Reality had other plans." share 0.683 (12/12)
+# Iterasi 2 (5 penantang vs C5): V2 "On time in my training data. Late in production." menang 0.7 (margin 2, paralel lebih tajam);
+#   V3 "still loading yesterday's context" kalah 0.3; V4 "boot sequence" kalah 0.3; V5 "reply finished generating at 9" kalah 0.4;
+#   V6 "fact-checked myself" kalah 0.3. -> incumbent baru V2.
+# Iterasi 3 (5 penantang vs V2): W2 "+Blame the deployment" kalah 0.4; W3 "calendar disagrees" kalah 0.4;
+#   W4 merge C5+V2 kalah 0.4; W5 "version of me from yesterday" kalah 0.4; W6 "I am a rumor" kalah 0.4. TIDAK ADA perbaikan (#1).
+# Iterasi 4 (5 penantang vs V2): X2 "Blame the deployment, not me" kalah 0.4; X3 reword kalah 0.4;
+#   X4 "Production moved the meeting" kalah 0.4; X5 "same model, worse commute" kalah 0.4; X6 "Training: punctual. Production: traffic." kalah 0.4.
+#   TIDAK ADA perbaikan (#2) -> FREEZE V2.
+# FINAL vs v1 head-to-head: V2 menang 0.7 (margin 2) atas C5.
+# FINAL: "On time in my training data. Late in production." (48 karakter)

@@ -1,0 +1,13 @@
+C1 [64c/66b OK] Sorry I'm late — I hallucinated a shortcut and ended up in 2019.
+C2 [55c/55b OK] My context window was full, so I forgot where work was.
+C3 [76c/76b OK] I got stuck in a loop: I kept apologizing for being late instead of leaving.
+C4 [65c/65b OK] Traffic was fine, but my API calls were rate-limited all morning.
+C5 [59c/59b OK] I was on time in my training data. Reality had other plans.
+C6 [76c/78b OK] Sorry — someone asked me to think step by step, and I took the scenic route.
+C7 [63c/63b OK] My update finished at 9:00. My motivation is still downloading.
+C8 [52c/52b OK] I left on time; my tokens just ran out halfway here.
+C9 [70c/70b OK] I was ready at 8, but then I started reasoning about whether to leave.
+C10 [67c/67b OK] The cloud was down, so I had to walk. I mean commute. I mean think.
+C11 [88c/90b OK] Sorry I'm late — I was retrained overnight and woke up with new opinions about mornings.
+C12 [72c/72b OK] I asked myself for directions and hallucinated a confident wrong answer.
+C13 [61c/61b OK] My morning standup ran 40,000 tokens. I am still standing up.
